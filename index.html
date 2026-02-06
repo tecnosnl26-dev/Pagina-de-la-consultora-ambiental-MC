@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MC</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>html {
+            scroll-behavior: smooth;
+        }body {
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.05em;color: #4a3f35;
+        }h1, h2, h3, h4, .fuente-titulo {
+            font-family: 'Libre Baskerville', serif;
+            letter-spacing: -0.01em;
+        }.hero-degradado {
+            background: linear-gradient(to bottom, rgba(22, 34, 16, 0.4) 0%, rgba(22, 34, 16, 0.85) 100%);
+        }details > summary::-webkit-details-marker {
+            display: none;
+        }.boton-whatsapp {
+            background-color: #52d411;
+            color: #162210;
+        }.boton-llamada {
+            background-color: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            color: white;
+        }.seccion-beige {
+            background-color: #fdfbf7;
+        }.texto-dorado-suave {
+            color: #b5a48b;
+        }
+    </style>
+</head>
+<body class="bg-[#f6f8f6] text-[#4a3f35]">
+<header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-gray-100">
+<nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-[#52d411] rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">eco</span>
+</div>
+<div class="flex flex-col">
+<span class="text-lg font-bold tracking-tight leading-none uppercase">MC </span>
+<span class="text-[10px] uppercase tracking-[0.2em] text-[#669a4c] font-bold">Consultora Ambiental</span>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-xs uppercase tracking-widest font-bold hover:text-[#52d411] transition-colors" href="#servicios">Especialidades</a>
+<a class="text-xs uppercase tracking-widest font-bold hover:text-[#52d411] transition-colors" href="#biografia">Sobre el Director</a>
+<a class="text-xs uppercase tracking-widest font-bold hover:text-[#52d411] transition-colors" href="#contacto">Contacto</a>
+<a class="boton-whatsapp px-6 py-2.5 rounded text-xs font-bold uppercase tracking-widest transition-all shadow-sm flex items-center gap-2 hover:brightness-105" href="https://wa.me/0971529582" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+                WhatsApp
+            </a>
+</div>
+</nav>
+</header>
+<main>
+<section class="relative h-[80vh] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Naturaleza e ingeniería" class="w-full h-full object-cover" src="./imagen.jpg">
+<div class="absolute inset-0 hero-degradado"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+<div class="max-w-3xl">
+<div class="inline-block px-4 py-1 border-l-2 border-[#52d411] mb-6">
+<span class="text-white text-xs font-bold tracking-[0.3em] uppercase">Excelencia en Ingeniería</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-8 italic">
+                    Consultora ambiental <span class="text-[#52d411]">MC</span>
+</h1>
+<p class="text-lg md:text-xl text-gray-200 font-light mb-12 leading-relaxed max-w-2xl">
+                    Ing. Cecilio Mosqueira — Una trayectoria de más de <span class="font-bold text-white">30 años</span> liderando soluciones sostenibles y rigor técnico.
+                </p>
+<div class="flex flex-wrap gap-5">
+<a class="boton-whatsapp px-8 py-4 rounded font-bold text-sm uppercase tracking-widest flex items-center gap-3 hover:scale-[1.02] transition-transform" href="https://wa.me/0971529582" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+                        Consulta por WhatsApp
+                    </a>
+<a class="boton-llamada px-8 py-4 rounded font-bold text-sm uppercase tracking-widest flex items-center gap-3 backdrop-blur-sm hover:bg-white/10 transition-colors" href="tel:0971529582">
+<span class="material-symbols-outlined">call</span>
+                        Llamar al Ing. Mosqueira
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 seccion-beige" id="servicios">
+<div class="max-w-4xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 text-[#4a3f35]">Áreas de Especialidad</h2>
+<div class="h-1 w-20 bg-[#52d411] mx-auto mb-6"></div>
+<p class="text-[#669a4c] font-medium tracking-wide uppercase text-xs">Servicios técnicos integrales y gestión normativa</p>
+</div>
+<div class="space-y-6">
+<details class="group bg-white border border-gray-100 rounded-lg shadow-sm overflow-hidden" open="">
+<summary class="flex items-center justify-between p-7 cursor-pointer list-none hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-[#669a4c] text-3xl">assessment</span>
+<h3 class="text-xl font-bold text-[#4a3f35]">Evaluación de Impacto Ambiental</h3>
+</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-gray-400">expand_more</span>
+</summary>
+<div class="px-7 pb-10 pt-2 text-gray-600 leading-relaxed border-t border-gray-50">
+<p class="mb-6 font-light">Desarrollamos estudios exhaustivos para asegurar la viabilidad ambiental de sus proyectos:</p>
+<ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-[#52d411] text-lg"></span> <span class="text-sm">Estudios de Impacto Ambiental</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-[#52d411] text-lg"></span> <span class="text-sm">Planes de Gestión Ambiental</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-[#52d411] text-lg"></span> <span class="text-sm">Monitoreo de biodiversidad</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-[#52d411] text-lg"></span> <span class="text-sm">Trámites de Licencia Ambiental</span></li>
+</ul>
+</div>
+</details>
+<details class="group bg-white border border-gray-100 rounded-lg shadow-sm overflow-hidden">
+<summary class="flex items-center justify-between p-7 cursor-pointer list-none hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-[#669a4c] text-3xl">delete_sweep</span>
+<h3 class="text-xl font-bold text-[#4a3f35]">Gestión de Residuos</h3>
+</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-gray-400">expand_more</span>
+</summary>
+<div class="px-7 pb-10 pt-2 text-gray-600 leading-relaxed border-t border-gray-50">
+<p class="mb-4 font-light text-sm">Optimización integral para el manejo de residuos industriales, peligrosos y urbanos, garantizando el cumplimiento de leyes vigentes.</p>
+</div>
+</details>
+<details class="group bg-white border border-gray-100 rounded-lg shadow-sm overflow-hidden">
+<summary class="flex items-center justify-between p-7 cursor-pointer list-none hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-[#669a4c] text-3xl"></span>
+<h3 class="text-xl font-bold text-[#4a3f35]">Auditorías Ambientales</h3>
+</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-gray-400">expand_more</span>
+</summary>
+<div class="px-7 pb-10 pt-2 text-gray-600 leading-relaxed border-t border-gray-50">
+<p class="font-light text-sm">Verificación de cumplimiento normativo y estándares internacionales para mitigar riesgos operativos y legales.</p>
+</div>
+</details>
+<details class="group bg-white border border-gray-100 rounded-lg shadow-sm overflow-hidden">
+<summary class="flex items-center justify-between p-7 cursor-pointer list-none hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-[#669a4c] text-3xl">gavel</span>
+<h3 class="text-xl font-bold text-[#4a3f35]">Asesoría Legal Ambiental</h3>
+</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-gray-400">expand_more</span>
+</summary>
+<div class="px-7 pb-10 pt-2 text-gray-600 leading-relaxed border-t border-gray-50">
+<p class="font-light text-sm">Defensa técnica y acompañamiento jurídico especializado ante organismos reguladores y procesos administrativos.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="py-28 bg-white" id="biografia">
+
+
+
+<div class="absolute -top-6 -left-6 w-full h-full border border-[#b5a48b] rounded-sm"></div>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="text-[#52d411] font-bold uppercase tracking-[0.3em] text-xs mb-6">Trayectoria Profesional</h2>
+<h3 class="text-4xl md:text-5xl font-bold mb-8 text-[#4a3f35] leading-tight italic">Ing. Cecilio Mosqueira</h3>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed font-light">
+                        Con más de tres décadas liderando proyectos de ingeniería de gran escala, el Ing. Mosqueira ha definido un estándar de excelencia técnica en la consultoría ambiental paraguaya.
+                    </p>
+<p class="text-lg text-gray-600 mb-12 leading-relaxed font-light">
+                        Su enfoque estratégico permite a las empresas conciliar el crecimiento industrial con la preservación del entorno, transformando las obligaciones ambientales en ventajas competitivas reales.
+                    </p>
+<div class="grid grid-cols-2 gap-12 py-10 border-t border-gray-100">
+<div>
+<span class="block text-5xl font-bold text-[#4a3f35] mb-2 italic">30+</span>
+<span class="text-xs font-bold uppercase tracking-widest text-[#669a4c]">Años de Experiencia</span>
+</div>
+<div>
+<span class="block text-5xl font-bold text-[#4a3f35] mb-2 italic">500+</span>
+<span class="text-xs font-bold uppercase tracking-widest text-[#669a4c]">Proyectos de Éxito</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-[#162210] text-white pt-24 pb-12" id="contacto">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="max-w-2xl mx-auto mb-20">
+<h2 class="text-4xl font-bold mb-6 italic">Inicie su Gestión Profesional</h2>
+<div class="h-1 w-16 bg-[#52d411] mx-auto mb-8"></div>
+<p class="text-gray-400 text-lg font-light">Contamos con la capacidad técnica para abordar desafíos ambientales complejos. Comuníquese directamente con nosotros.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-24">
+<a class="group flex flex-col items-center justify-center p-12 bg-white/5 border border-white/10 rounded-lg hover:bg-[#52d411] transition-all duration-500" href="https://wa.me/0971529582" target="_blank">
+<div class="w-20 h-20 bg-[#52d411] group-hover:bg-white text-[#162210] rounded-full flex items-center justify-center mb-8 transition-colors">
+<span class="material-symbols-outlined text-4xl">chat</span>
+</div>
+<span class="text-2xl font-bold mb-3 group-hover:text-[#162210] transition-colors">WhatsApp</span>
+<span class="text-gray-400 group-hover:text-[#162210]/70 font-medium text-sm uppercase tracking-widest">Atención inmediata</span>
+</a>
+<a class="group flex flex-col items-center justify-center p-12 bg-white/5 border border-white/10 rounded-lg hover:bg-white transition-all duration-500" href="tel:0971529582">
+<div class="w-20 h-20 bg-white/10 group-hover:bg-[#162210] text-white group-hover:text-white rounded-full flex items-center justify-center mb-8 transition-colors">
+<span class="material-symbols-outlined text-4xl">call</span>
+</div>
+<span class="text-2xl font-bold mb-3 group-hover:text-[#162210] transition-colors">Llamada Directa</span>
+<span class="text-gray-400 group-hover:text-[#162210]/70 font-medium text-sm uppercase tracking-widest">Hable con el Ingeniero</span>
+</a>
+</div>
+<div class="pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="p-1.5 bg-[#52d411] rounded text-[#162210]">
+<span class="material-symbols-outlined text-xl">eco</span>
+</div>
+<span class="font-bold tracking-widest uppercase text-sm">MC</span>
+</div>
+<div class="text-gray-500 text-xs uppercase tracking-widest font-medium">
+                    © 2024 Consultoría Ambiental Profesional. Todos los derechos reservados.
+                </div>
+</div>
+</div>
+</footer>
+</main>
+
+</body></html>
